@@ -93,6 +93,7 @@ export default function PricingPage() {
       <div className="relative max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center mb-12">
+          <p className="text-lg font-semibold text-purple-300 mb-4">Commercial prospects near your shop from $29/month. Start today, no demo call, no credit card.</p>
           <h1 className="text-5xl font-bold text-white mb-4">Choose Your Plan</h1>
           <p className="text-xl text-gray-300 mb-3">Start with a 3-day free trial. No credit card required. Upgrade anytime.</p>
           <p className="text-sm text-gray-400 mb-8">
